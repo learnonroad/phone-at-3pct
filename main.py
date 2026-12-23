@@ -3,7 +3,10 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "I'm at 3%, Maya — you've opened TikTok 14 times since lunch, so no, I won't be saving that 47-minute video. Goodbye forever-ish."
+THE_WARNING = "I'm at 3%, Maya"
+THE_CAUSE = "you've opened TikTok 14 times since lunch, so no, I won't be saving that 47-minute video."
+THE_FAREWELL = "Goodbye forever-ish."
+ENTRY_TEXT = f"{THE_WARNING} — {THE_CAUSE} {THE_FAREWELL}"
 
 
 def main() -> None:
